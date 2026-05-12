@@ -1,5 +1,5 @@
 {
-  "name": "@yandu/plugin-im-telegram",
+  "name": "yandu-plugin-im-telegram",
   "version": "1.0.0",
   "description": "Yandu Telegram IM plugin",
   "type": "module",

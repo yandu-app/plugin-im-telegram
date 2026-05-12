@@ -1,3 +1,3 @@
-# @yandu/plugin-im-telegram
+# yandu-plugin-im-telegram
 
 Yandu IM plugin.
